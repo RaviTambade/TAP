@@ -42,7 +42,17 @@ These success stories highlight the valuable contributions interns can make in v
      <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Swarali Lakade</a></li>
      <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Sarthak Kadam</a></li>
      <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Sai Jagdal</a></li>
- 
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Sejal Kulkarni</a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Chaitrali Patil</a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Arnav </a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Aniruddha Gadekar </a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Mayuri </a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Sahil kamble </a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Nirjal Naik </a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Nayana Surve</a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Rutuja Mokale</a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Sayali Kulkarni</a></li>
+     <li><a href="https://www.linkedin.com/in/sarthakwalake-dev/">Tanvi Sonawane</a></li>
 </ol>
 
 <a href="https://github.com/RaviTambade/tap/blob/main/notes/internrole.md">Intern Role in TAP</a>
