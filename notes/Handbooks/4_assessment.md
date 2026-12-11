@@ -1396,5 +1396,4 @@ We want students who become capable of solving problems, building products, usin
 
 *Learn. Apply. Build. Deploy. Grow.*
 
-## **Recommended next step**
 
