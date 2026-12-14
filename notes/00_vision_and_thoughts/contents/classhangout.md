@@ -17,7 +17,7 @@
 │                                                          │
 │  🧭 WE BELIEVE IN PACE LAYERS                            │
 │                                                          │
-│  ⚡ FAST AT THE EDGES                                   │
+│  ⚡ FAST AT THE EDGES                                    │
 │     • Experiments                                        │
 │     • Interfaces                                         │
 │     • Prototypes                                         │

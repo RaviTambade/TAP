@@ -16,8 +16,6 @@ they hesitated.
 Not because they lacked intelligence,
 but because they lacked **confidence born from capability**.
 
-
-
 ## The Gap We Couldn’t Ignore
 
 Traditional education does a reasonable job of teaching *what to study*.

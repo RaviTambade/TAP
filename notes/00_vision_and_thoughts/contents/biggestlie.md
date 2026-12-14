@@ -90,7 +90,7 @@ Then learn.
 Then refine.
 
 
-### 🚗💡 Because a **working Maruti** today…
+### 🚗💡 Because a **working Nano** today…
 
 > …is worth more than a **grounded Tesla** tomorrow.
 
