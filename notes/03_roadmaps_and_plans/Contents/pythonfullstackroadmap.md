@@ -46,7 +46,6 @@ Move students from *syntax followers* to *logical thinkers*.
 > “Can you explain your code without looking at it?”
 
 
-
 ## Phase 2: Backend Engineering Fundamentals
 
 ### **Weeks 4–6 | Flask + Django Core**
